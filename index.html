@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kim Minseo | My Pink World</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#fff7fa,#ffeaf4,#ffd8ea);
+color:#5f4b58;
+overflow-x:hidden;
+}
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background-image:
+radial-gradient(rgba(255,255,255,.8) 1px, transparent 1px);
+background-size:40px 40px;
+opacity:.5;
+pointer-events:none;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+color:#c86d97;
+letter-spacing:3px;
+animation:fadeUp 1s ease;
+}
+
+.hero p{
+margin-top:15px;
+font-size:1.1rem;
+color:#8b6d79;
+}
+
+.circle{
+width:180px;
+height:180px;
+border-radius:50%;
+background:linear-gradient(135deg,#ffc9df,#ffdced);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:80px;
+margin-bottom:30px;
+box-shadow:0 20px 50px rgba(255,120,180,.2);
+animation:float 4s infinite;
+}
+
+.highlights{
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+justify-content:center;
+margin-top:30px;
+}
+
+.highlight{
+background:white;
+padding:12px 18px;
+border-radius:999px;
+box-shadow:0 10px 20px rgba(255,150,200,.15);
+}
+
+.section{
+max-width:1000px;
+margin:auto;
+padding:80px 20px;
+}
+
+.card{
+background:rgba(255,255,255,.8);
+backdrop-filter:blur(15px);
+border-radius:30px;
+padding:40px;
+margin-bottom:40px;
+box-shadow:0 20px 40px rgba(255,140,180,.15);
+opacity:0;
+transform:translateY(50px);
+transition:1s;
+}
+
+.card.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.card h2{
+font-size:2rem;
+color:#c86d97;
+margin-bottom:15px;
+text-align:center;
+}
+
+.card p{
+text-align:center;
+line-height:1.8;
+}
+
+.cat-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.cat-card{
+background:white;
+padding:30px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 15px 30px rgba(255,150,190,.12);
+transition:.3s;
+}
+
+.cat-card:hover{
+transform:translateY(-10px);
+}
+
+.cat-card .emoji{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.paris{
+text-align:center;
+padding:80px 20px;
+border-radius:30px;
+background:rgba(255,255,255,.7);
+}
+
+.paris h2{
+font-size:3rem;
+color:#c86d97;
+}
+
+.paris p{
+margin-top:20px;
+line-height:2;
+}
+
+footer{
+text-align:center;
+padding:60px 20px;
+color:#8b6d79;
+}
+
+@keyframes float{
+0%,100%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-12px);
+}
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.8rem;
+}
+
+.circle{
+width:140px;
+height:140px;
+font-size:60px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="circle">🎀</div>
+
+<h1>KIM MINSEO</h1>
+
+<p>my pink little world</p>
+
+<div class="highlights">
+<div class="highlight">👑 Blair</div>
+<div class="highlight">🏎️ Ferrari</div>
+<div class="highlight">🐱 Cats</div>
+<div class="highlight">🗼 Paris</div>
+</div>
+
+</section>
+
+<div class="section">
+
+<div class="card reveal">
+<h2>👑 Blair Waldorf</h2>
+
+<p>
+Fashion.<br>
+Confidence.<br>
+Elegance.<br><br>
+
+My favorite character ever.
+</p>
+</div>
+
+<div class="card reveal">
+<h2>🏎️ Scuderia Ferrari</h2>
+
+<p>
+Speed.<br>
+Passion.<br>
+Legacy.<br><br>
+
+The team I always cheer for.
+</p>
+</div>
+
+<div class="card reveal">
+
+<h2>🐱 My Babies</h2>
+
+<div class="cat-grid">
+
+<div class="cat-card">
+<div class="emoji">🐱</div>
+<h3>Dallimi</h3>
+<br>
+<p>
+Golden Fur ✨<br>
+Yellow Eyes 💛<br>
+Munchkin Persian
+</p>
+</div>
+
+<div class="cat-card">
+<div class="emoji">🐾</div>
+<h3>Somi</h3>
+<br>
+<p>
+White Fur 🤍<br>
+Yellow Eyes 💛<br>
+Little Sister
+</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="paris">
+
+<h2>🗼 Paris</h2>
+
+<p>
+cafés ☕<br>
+fashion 👗<br>
+pink sunset 🌸<br>
+old money mood ✨
+</p>
+
+</div>
+
+</div>
+
+<footer>
+💖 Made with Love by Minseo
+</footer>
+
+<script>
+
+const cards = document.querySelectorAll(".reveal");
+
+const observer = new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+
+});
+
+});
+
+cards.forEach(card=>observer.observe(card));
+
+</script>
+
+</body>
+</html>
